@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfolio de Bruno Saracho - Desarrollador Backend en Java.">
+    <meta name="theme-color" content="#07111f">
+    <title>Bruno Saracho | Java Backend Developer</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+        emailjs.init('duFxvNrc5O6L4vruw');
+    </script>
+</head>
+
+<body>
+    <div class="site-bg" aria-hidden="true">
+        <span class="orb orb-one"></span>
+        <span class="orb orb-two"></span>
+        <span class="grid"></span>
+    </div>
+
+    <header class="hero" id="inicio">
+        <nav class="navbar" aria-label="Navegación principal">
+            <a class="brand" href="#inicio" aria-label="Ir al inicio">
+                <span class="brand-mark">&lt;/&gt;</span>
+                <span>Bruno<span class="accent">.</span></span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#projects">Proyectos</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <div class="hero-copy reveal">
+                <p class="eyebrow"><span class="status-dot"></span> Disponible para oportunidades</p>
+
+                <h1>Hola, soy <span>Bruno Saracho.</span></h1>
+
+                <div class="typing-line">
+                    <span class="typing-prefix">Desarrollador </span>
+                    <span id="typingText">Backend en Java</span><span class="cursor">|</span>
+                </div>
+
+                <p class="hero-description">
+                    Construyo aplicaciones y APIs con Java y Spring Boot,
+                    enfocándome en código claro, buenas prácticas y soluciones que funcionen.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#projects">Ver proyectos <span>↓</span></a>
+                    <a class="btn btn-secondary" href="#contact">Contactarme <span>→</span></a>
+                </div>
+
+                <div class="hero-tech">
+                    <span>Java</span>
+                    <span>Spring Boot</span>
+                    <span>MySQL</span>
+                    <span>REST API</span>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="profile-glow"></div>
+                <div class="profile-card">
+                    <div class="code-window">
+                        <div class="window-bar">
+                            <span></span><span></span><span></span>
+                            <small>Bruno.java</small>
+                        </div>
+                        <pre><code><span class="code-purple">@SpringBootApplication</span>
+<span class="code-blue">public class</span> <span class="code-yellow">Portfolio</span> {
+
+  <span class="code-blue">public static void</span> <span class="code-yellow">main</span>(
+      String[] args) {
+      SpringApplication
+        .<span class="code-yellow">run</span>(Portfolio.class, args);
+  }
+}</code></pre>
+                    </div>
+                    <img src="img/img.jpg" alt="Foto de Bruno Saracho" class="profile-image">
+                </div>
+                <div class="floating-badge badge-java">☕ Java</div>
+                <div class="floating-badge badge-spring">◆ Spring</div>
+            </div>
+        </div>
+
+        <a class="scroll-indicator" href="#about" aria-label="Desplazarse hacia abajo">
+            <span></span>
+            Scroll
+        </a>
+    </header>
+
+    <main>
+        <section id="about" class="section about-section">
+            <div class="section-heading reveal">
+                <p class="section-label">01 / SOBRE MÍ</p>
+                <h2>Un poco sobre <span>mí</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text glass-card reveal">
+                    <p>
+                        Soy desarrollador Backend en <strong>Java</strong>. Aprendí este lenguaje
+                        en la <strong>UNSA</strong> (Universidad Nacional de Salta), donde estudio
+                        la carrera de <strong>Técnico en Programación</strong>.
+                    </p>
+                    <p>
+                        También aprendí <strong>Spring Boot</strong> de forma autodidacta y cuento
+                        con el título de <strong>Técnico Electromecánico</strong> de la
+                        E.E.T. N.º 3134.
+                    </p>
+                    <p>
+                        Me interesa seguir creciendo como desarrollador, construir proyectos reales
+                        y convertir lo que aprendo en soluciones concretas.
+                    </p>
+                </div>
+
+                <div class="about-facts reveal">
+                    <div class="fact-card">
+                        <span class="fact-number">01</span>
+                        <h3>Backend</h3>
+                        <p>Java, Spring Boot, APIs REST y persistencia de datos.</p>
+                    </div>
+                    <div class="fact-card">
+                        <span class="fact-number">02</span>
+                        <h3>Aprendizaje</h3>
+                        <p>Estudio y desarrollo proyectos para seguir mejorando.</p>
+                    </div>
+                    <div class="fact-card">
+                        <span class="fact-number">03</span>
+                        <h3>Base técnica</h3>
+                        <p>Formación en programación y título de Técnico Electromecánico.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills-section">
+            <div class="section-heading reveal">
+                <p class="section-label">02 / HABILIDADES</p>
+                <h2>Lo que <span>utilizo</span></h2>
+                <p class="section-subtitle">Tecnologías con las que trabajo y sigo practicando.</p>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card reveal">
+                    <div class="skill-icon">☕</div>
+                    <div>
+                        <h3>Java</h3>
+                        <p>Programación orientada a objetos y desarrollo backend.</p>
+                    </div>
+                </article>
+                <article class="skill-card reveal">
+                    <div class="skill-icon">◆</div>
+                    <div>
+                        <h3>Spring Boot</h3>
+                        <p>Aplicaciones backend y APIs REST.</p>
+                    </div>
+                </article>
+                <article class="skill-card reveal">
+                    <div class="skill-icon">DB</div>
+                    <div>
+                        <h3>MySQL</h3>
+                        <p>Modelado, consultas y persistencia de datos.</p>
+                    </div>
+                </article>
+                <article class="skill-card reveal">
+                    <div class="skill-icon">&lt;/&gt;</div>
+                    <div>
+                        <h3>HTML & CSS</h3>
+                        <p>Estructura y diseño de interfaces web.</p>
+                    </div>
+                </article>
+                <article class="skill-card reveal">
+                    <div class="skill-icon">JS</div>
+                    <div>
+                        <h3>JavaScript</h3>
+                        <p>Interactividad y comportamiento del frontend.</p>
+                    </div>
+                </article>
+                <article class="skill-card reveal">
+                    <div class="skill-icon">C</div>
+                    <div>
+                        <h3>C</h3>
+                        <p>Fundamentos de programación y lógica.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects-section">
+            <div class="section-heading reveal">
+                <p class="section-label">03 / PROYECTOS</p>
+                <h2>Proyectos que <span>construí</span></h2>
+                <p class="section-subtitle">Hacé clic en las imágenes para explorar más capturas.</p>
+            </div>
+
+            <div class="projects-list">
+                <article class="project-card featured reveal">
+                    <div class="project-image-wrap">
+                        <img src="img/portada3.jpg" alt="Galería de imágenes con registro de usuarios" class="main-image">
+                        <button class="image-hint" type="button">Ver capturas <span>↗</span></button>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-number">01</div>
+                        <p class="project-type">Aplicación web</p>
+                        <h3>Galería de Imágenes — Versión 2</h3>
+                        <p>
+                            Evolución de la galería anterior con registro de usuarios, publicación
+                            de imágenes, contraseñas encriptadas y roles de usuarios.
+                        </p>
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>MySQL</span>
+                            <span>Security</span>
+                        </div>
+                        <a class="project-link" href="https://github.com/SarachoBruno/galeriaConRegistroDeUsuarios" target="_blank" rel="noopener noreferrer">
+                            Ver código <span>↗</span>
+                        </a>
+                    </div>
+
+                    <div class="masImg modal" role="dialog" aria-modal="true" aria-label="Capturas de Galería de Imágenes Versión 2">
+                        <button class="close" type="button" aria-label="Cerrar">&times;</button>
+                        <div class="modal-content">
+                            <img src="img/galeriaUsuarios.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios2.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios3.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios4.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios5.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios6.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios7.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios8.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios9.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios10.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios11.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios12.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios13.jpg" alt="Captura de Galería de Imágenes">
+                            <img src="img/galeriaUsuarios14.jpg" alt="Captura de Galería de Imágenes">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-image-wrap">
+                        <img src="img/portada1.jpg" alt="Directorio de películas" class="main-image">
+                        <button class="image-hint" type="button">Ver capturas <span>↗</span></button>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-number">02</div>
+                        <p class="project-type">Aplicación web</p>
+                        <h3>Directorio de Películas</h3>
+                        <p>
+                            Una lista personal para guardar películas y series que quieras ver,
+                            con opciones para agregar, eliminar y modificar registros.
+                        </p>
+                        <div class="project-tags">
+                            <span>Java</span>
+                            <span>Web</span>
+                            <span>CRUD</span>
+                        </div>
+                        <a class="project-link" href="https://github.com/trompeta17/Directorio-de-peliculas" target="_blank" rel="noopener noreferrer">
+                            Ver código <span>↗</span>
+                        </a>
+                    </div>
+
+                    <div class="masImg modal" role="dialog" aria-modal="true" aria-label="Capturas del Directorio de Películas">
+                        <button class="close" type="button" aria-label="Cerrar">&times;</button>
+                        <div class="modal-content">
+                            <img src="img/img2.jpg" alt="Captura del proyecto">
+                            <img src="img/peliculas1.jpg" alt="Captura del proyecto">
+                            <img src="img/peliculas2.jpg" alt="Captura del proyecto">
+                            <img src="img/peliculas3.jpg" alt="Captura del proyecto">
+                            <img src="img/peliculas4.jpg" alt="Captura del proyecto">
+                            <img src="img/peliculas5.jpg" alt="Captura del proyecto">
+                            <img src="img/peliculas6.jpg" alt="Captura del proyecto">
+                            <img src="img/peliculas7.jpg" alt="Captura del proyecto">
+                            <img src="img/peliculas8.jpg" alt="Captura del proyecto">
+                            <img src="img/peliculas9.jpg" alt="Captura del proyecto">
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-image-wrap">
+                        <img src="img/portada2.jpg" alt="Galería de imágenes" class="main-image">
+                        <button class="image-hint" type="button">Ver capturas <span>↗</span></button>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-number">03</div>
+                        <p class="project-type">Aplicación web</p>
+                        <h3>Galería de Imágenes</h3>
+                        <p>
+                            Galería donde se pueden explorar y filtrar imágenes de anime,
+                            películas o series, además de descargarlas.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a class="project-link" href="https://github.com/trompeta17/Galeria-de-imagenes" target="_blank" rel="noopener noreferrer">
+                            Ver código <span>↗</span>
+                        </a>
+                    </div>
+
+                    <div class="masImg modal" role="dialog" aria-modal="true" aria-label="Capturas de Galería de Imágenes">
+                        <button class="close" type="button" aria-label="Cerrar">&times;</button>
+                        <div class="modal-content">
+                            <img src="img/galeria1.jpg" alt="Captura de la galería">
+                            <img src="img/galeria2.jpg" alt="Captura de la galería">
+                            <img src="img/galeria3.jpg" alt="Captura de la galería">
+                            <img src="img/galeria4.jpg" alt="Captura de la galería">
+                            <img src="img/galeria5.jpg" alt="Captura de la galería">
+                            <img src="img/galeria6.jpg" alt="Captura de la galería">
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="contact-card reveal">
+                <div class="contact-copy">
+                    <p class="section-label">04 / CONTACTO</p>
+                    <h2>¿Hablamos?</h2>
+                    <p>
+                        Si querés contactarme por una oportunidad laboral, un proyecto
+                        o simplemente conocer más sobre mi trabajo, podés escribirme.
+                    </p>
+
+                    <div class="contact-links">
+                        <a href="https://www.linkedin.com/in/bruno-saracho/" target="_blank" rel="noopener noreferrer">
+                            <span>in</span> LinkedIn <b>↗</b>
+                        </a>
+                        <a href="https://github.com/SarachoBruno" target="_blank" rel="noopener noreferrer">
+                            <span>GH</span> GitHub <b>↗</b>
+                        </a>
+                    </div>
+                </div>
+
+                <form id="contactForm">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" placeholder="Tu nombre" autocomplete="name" required>
+
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" placeholder="tu@email.com" autocomplete="email" required>
+
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Escribí tu mensaje..." required></textarea>
+
+                    <button class="btn btn-primary submit-btn" type="submit">
+                        Enviar mensaje <span>→</span>
+                    </button>
+                    <p id="responseMessage" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <a class="brand" href="#inicio">
+                <span class="brand-mark">&lt;/&gt;</span>
+                <span>Bruno<span class="accent">.</span></span>
+            </a>
+            <p>Diseñado y desarrollado por Bruno Saracho · <span id="year">2026</span></p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/bruno-saracho/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/SarachoBruno" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script/codigo.js"></script>
+</body>
+</html>
